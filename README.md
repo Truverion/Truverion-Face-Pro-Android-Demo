@@ -1,0 +1,22 @@
+# Truverion-Face-Pro-Android
+
+Android demo for registering a face, identifying it against local profiles, and checking liveness during recognition. Registration works with the live camera or a photo. Face crops and templates are stored in the app's local SQLite database. The demo has no recognition server dependency.
+
+## Run in Android Studio
+
+1. Open this folder in Android Studio. Install Android SDK Platform 33 when prompted. In **Settings → Build, Execution, Deployment → Build Tools → Gradle**, choose a **JDK 17** Gradle JVM for the included Gradle 7.5 wrapper.
+2. Place your Android SDK license at `app/src/main/assets/license` with no filename extension. The license must be issued for the Android application ID `tech.truverion.face.pro` and be compatible with the included Pro engine. Linux licenses and desktop engine files cannot be used in this app. A missing or invalid license is shown on the home screen and camera workflows remain disabled until activation succeeds.
+3. Sync Gradle, connect an ARM Android phone running Android 7.0 or newer, and run the `app` configuration. Enable USB debugging on the phone for Android Studio deployment. The bundled engine has ARM64 and ARMv7 libraries.
+4. Use **Open Camera** or **Choose a Photo**, then review the face preview and enter a profile name. Use **Face Recognition** or **Liveness + Recognition** to compare against saved profiles. **Analyze with Camera** and **Analyze a Photo** open the Pro analysis results.
+
+The engine and camera AARs are supplied by the original Android Pro project. The launcher, application ID, screens, and documentation are branded for Truverion. Open **Face analysis** to inspect a camera capture or a selected photo for face quality, luminance, occlusion, eye closure, mouth openness, head pose and visual estimates. This flow does not enroll the analyzed face.
+
+## Core and Pro installations
+
+Core and Pro have different application IDs and can be installed side by side. Each edition requires a license issued for its own application ID.
+
+## If Gradle 7.5 times out
+
+Android Studio downloads Gradle 7.5 automatically on first sync using the included Gradle Wrapper. First sync requires access to the Gradle distribution endpoint and its download redirects, Google Maven, Maven Central, and the Gradle Plugin Portal. If it times out, check the network or configure your proxy in Android Studio, then retry sync. Keep the HTTPS distribution URL in the shared project so it works across machines.
+
+[Truverion documentation](https://docs.truverion.tech)
