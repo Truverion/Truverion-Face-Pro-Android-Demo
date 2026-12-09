@@ -2,7 +2,7 @@
 
 Run on-device face recognition and liveness checks, and use the Pro analysis mode to inspect face visibility, head pose, eye closure, and mouth state.
 
-[Download the Truverion Face Pro Android SDK](https://drive.google.com/file/d/1eD4siO1ur-97mHI8DtLwuSbRaeJVQjot/view?usp=sharing) · [Developer documentation](https://docs.truverion.tech)
+[Download the Truverion Face Pro Android SDK](https://drive.google.com/file/d/1eD4siO1ur-97mHI8DtLwuSbRaeJVQjot/view?usp=sharing) · [Developer documentation](https://docs.truverion.tech) · [Contact & Support](#contact--support)
 
 ## Requirements
 
@@ -36,3 +36,22 @@ Run on-device face recognition and liveness checks, and use the Pro analysis mod
 | SDK activation fails | Check the license file location and confirm the license was issued for `tech.truverion.face.pro`. |
 
 Use the [Face Android demo](https://github.com/Truverion/Truverion-Face-Android-Demo) for face recognition and liveness without the Pro analysis workflow. Both editions can be installed side by side with their respective licenses.
+
+## Contact & Support
+
+Contact Truverion for SDK integration, demo access, licensing, or technical support. See the [GitBook support guide](https://docs.truverion.tech/resources-and-support/contact-and-support) for what to include in your request.
+
+| Channel | Contact |
+| --- | --- |
+| ✉️ Email | [contact@truverion.tech](mailto:contact@truverion.tech) |
+| ✈️ Telegram | [@truverion](https://t.me/truverion) |
+| 💬 WhatsApp | [+1 (706) 254-1372](https://wa.me/17062541372) |
+
+### Website & social links
+
+| Channel | Link |
+| --- | --- |
+| 🌐 Website | [truverion.tech](https://truverion.tech) |
+| 💼 LinkedIn | [Truverion](https://www.linkedin.com/company/truverion) |
+| ⓕ Facebook | [Truverion](https://www.facebook.com/share/1FbpXN8z6x/) |
+| 𝕏 X | [@Truverion](https://x.com/Truverion) |
