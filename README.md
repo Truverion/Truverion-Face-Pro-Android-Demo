@@ -1,29 +1,50 @@
-# Truverion Face Pro for Android
+# Face Recognition, Liveness, and Analysis for Android
 
-Run on-device face recognition and liveness checks, and use the Pro analysis mode to inspect face visibility, head pose, eye closure, and mouth state.
+Register and match faces on an Android device. The Pro demo also lets you inspect face attributes from a live capture or a photo.
 
-[Download the Truverion Face Pro Android SDK](https://drive.google.com/file/d/1eD4siO1ur-97mHI8DtLwuSbRaeJVQjot/view?usp=sharing) · [Developer documentation](https://docs.truverion.tech) · [Contact & Support](#contact--support)
+[Download the Truverion Face Pro Android SDK](https://drive.google.com/file/d/1eD4siO1ur-97mHI8DtLwuSbRaeJVQjot/view?usp=sharing) · [GitBook sample guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/android/sample-application)
+
+[Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Contact & Support](#contact--support)
 
 ## Requirements
 
-- Android Studio with Android SDK Platform 33 and JDK 17.
-- An ARM Android phone running Android 7.0 or later, with USB debugging enabled.
-- The matching SDK and a license for `tech.truverion.face.pro`.
+| Item | Required for this sample |
+| --- | --- |
+| Build tools | Android Studio, SDK Platform 33, and JDK 17 |
+| Test device | ARM Android phone running Android 7.0 or later, with USB debugging enabled |
+| Application ID | `tech.truverion.face.pro` |
+| SDK and license | Use the SDK package for this sample and a license issued for the ID above. |
 
-## Run in Android Studio
+Core and Pro can be installed side by side. Each edition uses its own application ID and license.
+
+## Setup
+
+### Get the source
+
+```bash
+git clone https://github.com/Truverion/Truverion-Face-Pro-Android-Demo.git
+cd Truverion-Face-Pro-Android-Demo
+```
+
+### Install the SDK and run in Android Studio
 
 1. Download the SDK. Place the matching Pro `libfacesdk/` Gradle module in the repository root, next to `app/`.
 2. Add a license issued for `tech.truverion.face.pro` at `app/src/main/assets/license` without a file extension.
 3. Open the repository root in Android Studio. Set the **Gradle JVM** to JDK 17 and sync the project.
 4. Select your connected phone, run the **app** configuration, and allow camera access when prompted.
 
-## Try the demo
+## Sample application
 
-1. Register a face using **Open Camera** or **Choose a Photo**.
-2. Try **Face Recognition** or **Liveness + Recognition**, then open **Match details**.
-3. Use **Analyze with Camera** or **Analyze a Photo** to inspect face attributes.
+Launch the app and check the license status before starting the workflow.
 
-## Sample application walkthrough
+| Workflow | Start here | What to look for |
+| --- | --- | --- |
+| Register a face | **Open Camera** or **Choose a Photo** | Save a reference for later matching. |
+| Match a face | **Face Recognition** | Compare the live capture with registered profiles. |
+| Check liveness and match | **Liveness + Recognition** | Apply the liveness threshold and review the match. |
+| Analyze a face | **Analyze with Camera** or **Analyze a Photo** | Inspect face visibility, head pose, eye closure, and mouth state. |
+
+### Walkthrough
 
 ![Face registration, recognition, liveness-assisted matching, and face analysis](assets/Truverion-Face-Pro-Android-Branded-Walkthrough.webp)
 
@@ -31,11 +52,15 @@ Run on-device face recognition and liveness checks, and use the Pro analysis mod
 
 | Symptom | What to check |
 | --- | --- |
-| Gradle sync cannot find the SDK | Check that the \`libfacesdk/\` module for this edition is in the project root layout described above. |
+| Gradle sync cannot find the SDK | Check that the `libfacesdk/` module for this edition is in the project root layout described above. |
 | Gradle download times out | Confirm your network can reach the Gradle distribution server and its redirects, then retry sync. |
 | SDK activation fails | Check the license file location and confirm the license was issued for `tech.truverion.face.pro`. |
 
-Use the [Face Android demo](https://github.com/Truverion/Truverion-Face-Android-Demo) for face recognition and liveness without the Pro analysis workflow. Both editions can be installed side by side with their respective licenses.
+## Next steps
+
+- [Read the GitBook sample guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/android/sample-application) for the platform walkthrough.
+- [Check platform compatibility](https://docs.truverion.tech/get-started/platform-compatibility) before integrating the SDK.
+- Explore the companion demo in [Face for Android](https://github.com/Truverion/Truverion-Face-Android-Demo).
 
 ## Contact & Support
 
