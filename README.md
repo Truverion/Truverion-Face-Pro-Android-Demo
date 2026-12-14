@@ -7,7 +7,7 @@
 
 Register and match faces on an Android device. The Pro demo also lets you inspect face attributes from a live capture or a photo.
 
-**[Download SDK](https://drive.google.com/file/d/1eD4siO1ur-97mHI8DtLwuSbRaeJVQjot/view?usp=sharing)** · [GitBook sample guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/android/sample-application)
+[GitBook sample guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/android/sample-application)
 
 [Features](#features) · [Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Support](#contact--support)
 
@@ -39,7 +39,7 @@ cd Truverion-Face-Pro-Android-Demo
 
 ### Install the SDK and run in Android Studio
 
-1. Download the SDK. Place the matching Pro `libfacesdk/` Gradle module in the repository root, next to `app/`.
+1. Place the matching Pro `libfacesdk/` Gradle module in the repository root, next to `app/`.
 2. Add a license issued for `tech.truverion.face.pro` at `app/src/main/assets/license` without a file extension.
 3. Open the repository root in Android Studio. Set the **Gradle JVM** to JDK 17 and sync the project.
 4. Select your connected phone, run the **app** configuration, and allow camera access when prompted.
