@@ -7,13 +7,13 @@
 
 Register and match faces on an Android device. The Pro demo also lets you inspect face attributes from a live capture or a photo.
 
-[GitBook sample guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/android/sample-application)
-
-[Features](#features) · [Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Support](#contact--support)
-
 ## Download the demo
 
-[Truverion-Face-Pro-Android.zip](https://drive.google.com/file/d/12KYhkFdAGxLn0VFb4DK0FcN-XL4YGWUu/view?usp=sharing)
+**[Truverion-Face-Pro-Android.zip](https://drive.google.com/file/d/12KYhkFdAGxLn0VFb4DK0FcN-XL4YGWUu/view?usp=sharing)**
+
+Extract the ZIP and follow the setup steps below for Android.
+
+[Platform guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/android/sample-application) · [Requirements](#requirements) · [Setup](#setup) · [Walkthrough](#walkthrough) · [Support](#contact--support)
 
 ## Features
 
@@ -34,18 +34,15 @@ Core and Pro can be installed side by side. Each edition uses its own applicatio
 
 ## Setup
 
-### Get the source
+### Open the project
 
-```bash
-git clone https://github.com/Truverion/Truverion-Face-Pro-Android-Demo.git
-cd Truverion-Face-Pro-Android-Demo
-```
+Use the extracted demo folder for the setup steps below.
 
 ### Install the SDK and run in Android Studio
 
-1. Place the matching Pro `libfacesdk/` Gradle module in the repository root, next to `app/`.
+1. Place the matching Pro `libfacesdk/` Gradle module in the extracted project folder, next to `app/`.
 2. Add a license issued for `tech.truverion.face.pro` at `app/src/main/assets/license` without a file extension.
-3. Open the repository root in Android Studio. Set the **Gradle JVM** to JDK 17 and sync the project.
+3. Open the extracted project folder in Android Studio. Set the **Gradle JVM** to JDK 17 and sync the project.
 4. Select your connected phone, run the **app** configuration, and allow camera access when prompted.
 
 ## Sample application
