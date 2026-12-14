@@ -11,6 +11,10 @@ Register and match faces on an Android device. The Pro demo also lets you inspec
 
 [Features](#features) · [Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Support](#contact--support)
 
+## Download the demo
+
+[Truverion-Face-Pro-Android.zip](https://drive.google.com/file/d/12KYhkFdAGxLn0VFb4DK0FcN-XL4YGWUu/view?usp=sharing)
+
 ## Features
 
 - Match enrolled faces and check liveness.
