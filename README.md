@@ -9,9 +9,9 @@ Register and match faces on an Android device. The Pro demo also lets you inspec
 
 ## Download the demo
 
-**[Truverion-Face-Pro-Android.zip](https://drive.google.com/file/d/12KYhkFdAGxLn0VFb4DK0FcN-XL4YGWUu/view?usp=sharing)**
+**[Request demo access](mailto:contact@truverion.tech?subject=Demo%20access%20request%20%E2%80%94%20Truverion-Face-Pro-Android.zip)**
 
-This link opens the runnable project ZIP for Android. GitHub’s **Code → Download ZIP** downloads the README and its images. If Drive asks for access, [contact Truverion](mailto:contact@truverion.tech) with the ZIP filename.
+Include the Google account email you’ll use to open the ZIP. Once you have access, sign in to that account and download [Truverion-Face-Pro-Android.zip](https://drive.google.com/file/d/12KYhkFdAGxLn0VFb4DK0FcN-XL4YGWUu/view?usp=sharing), the runnable project for Android.
 
 Extract the project ZIP and follow the [setup instructions](#setup).
 
