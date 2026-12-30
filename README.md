@@ -3,7 +3,7 @@
   <img src="assets/truverion-logo.svg" alt="Truverion" width="240">
 </picture>
 
-# Face Recognition, Liveness Detection and Face Analysis SDK for Android
+# Face Recognition, Liveness Detection and Face Analysis SDK for Android (Pro)
 
 Truverion Face Recognition SDK for Android (Pro) combines on-device facial recognition, passive face liveness detection and facial attribute analysis for mobile identity verification and biometric authentication.
 
@@ -87,7 +87,8 @@ Launch the app and check the license status before starting the workflow.
 
 - [Read the GitBook sample guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/android/sample-application) for the platform walkthrough.
 - [Check platform compatibility](https://docs.truverion.tech/get-started/platform-compatibility) before integrating the SDK.
-- Explore the companion demo in [Face for Android](https://github.com/Truverion/Truverion-Face-Android-Demo).
+- For face matching and liveness without attribute analysis, see [Face Core for Android](https://github.com/Truverion/Truverion-Face-Android-Demo).
+- Explore [face comparison](https://github.com/Truverion/Truverion-Face-Recognition-Demo) and [face liveness detection](https://github.com/Truverion/Truverion-Face-Liveness-Detection-Demo) on Linux.
 
 ## Licensing and Evaluation
 
